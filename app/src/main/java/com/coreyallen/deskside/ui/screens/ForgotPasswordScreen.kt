@@ -45,7 +45,7 @@ fun ForgotPasswordScreen(
             ) { state ->
                 if (state) {
                     Text(
-                        text = "You work in IT! Reset your own password!",
+                        text = "Please contact your IT department.",
                         style = MaterialTheme.typography.titleLarge,
                         textAlign = TextAlign.Center
                     )
